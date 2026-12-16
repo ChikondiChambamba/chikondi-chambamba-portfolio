@@ -1,0 +1,8 @@
+node_modules
+dist
+*.local
+.DS_Store
+
+# Not part of the site: original photo (has GPS location data) and personal notes
+assets/pictures/
+src/file notes
