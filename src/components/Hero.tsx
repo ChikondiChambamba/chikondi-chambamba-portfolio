@@ -65,9 +65,9 @@ export default function Hero() {
         >
           <img
             src={portrait}
-            alt="Chikondi Chambamba smiling, wearing glasses, a dark green blazer and a white open-collar shirt"
-            width={1200}
-            height={1489}
+            alt="Chikondi Chambamba in a dark suit and white shirt, hands joined in front of him"
+            width={804}
+            height={1562}
             fetchPriority="high"
             className="mx-auto block h-auto w-full max-w-[30rem] mask-b-from-80% mask-b-to-100% lg:absolute lg:bottom-0 lg:left-1/2 lg:h-[calc(100%-1.5rem)] lg:w-auto lg:max-h-[58rem] lg:max-w-none lg:-translate-x-1/2"
           />

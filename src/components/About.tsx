@@ -13,9 +13,9 @@ export default function About() {
             <div className="absolute inset-x-0 bottom-0 top-[18%] bg-surface-2" />
             <img
               src={portrait}
-              alt="Black and white portrait of Chikondi Chambamba standing with hands clasped"
-              width={900}
-              height={1430}
+              alt="Black and white portrait of Chikondi Chambamba smiling, in a suit and white shirt"
+              width={1075}
+              height={1537}
               loading="lazy"
               className="relative mx-auto block h-auto w-[86%]"
             />
