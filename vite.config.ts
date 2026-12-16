@@ -63,8 +63,11 @@ function projectPages(siteUrl: string): Plugin {
 }
 
 export default defineConfig(({ mode }) => {
-  const siteUrl = (loadEnv(mode, process.cwd()).VITE_SITE_URL ?? '').replace(/\/$/, '')
+  const env = loadEnv(mode, process.cwd(), '')
+  const siteUrl = (env.VITE_SITE_URL ?? '').replace(/\/$/, '')
   return {
+    // The folder the site is served from, e.g. /repo-name/ on GitHub Pages.
+    base: env.BASE_PATH || '/',
     plugins: [react(), tailwindcss(), absoluteUrls(siteUrl), projectPages(siteUrl)],
   }
 })

@@ -11,8 +11,8 @@ export const site = {
   github: null as string | null,
 
   /**
-   * Put the final PDF in /public and set this to its path, e.g.
-   * '/Chikondi-Chambamba-CV.pdf'. While null, the button requests the CV by
+   * Put the final PDF in /public and set this to its file name, e.g.
+   * 'Chikondi-Chambamba-CV.pdf'. While null, the button requests the CV by
    * email. Remove the referees page from the PDF before publishing it.
    */
   cvFile: null as string | null,

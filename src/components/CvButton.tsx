@@ -6,7 +6,7 @@ import { mailtoLink } from '../lib/contact'
 export default function CvButton() {
   if (site.cvFile) {
     return (
-      <a href={site.cvFile} download className="btn btn-gold">
+      <a href={import.meta.env.BASE_URL + site.cvFile} download className="btn btn-gold">
         <Download aria-hidden="true" className="size-4" />
         Download CV
       </a>

@@ -37,5 +37,10 @@ code is in `src/lib/contact.ts`.
 
 ## Deploying
 
-Upload `dist/` to any static host, at the root of a domain. Direct links to case studies work
+Every push to `main` builds the site and publishes it to GitHub Pages
+(`.github/workflows/deploy.yml`):
+https://chikondichambamba.github.io/chikondi-chambamba-portfolio/
+
+For another host, run `npm run build` and upload `dist/`. Set `BASE_PATH` if the site is not
+at the root of its domain, e.g. `BASE_PATH=/my-folder/`. Direct links to case studies work
 without redirect rules.
